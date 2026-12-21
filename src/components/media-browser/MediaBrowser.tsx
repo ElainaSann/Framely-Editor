@@ -1,5 +1,5 @@
 import React, { useRef, useState } from 'react';
-import { List, Search, Film, Music, Image as ImageIcon } from 'lucide-react';
+import { Search, Film, Music, Image as ImageIcon } from 'lucide-react';
 import { useStore } from '../../store';
 import { createMediaItem } from '../../services/media';
 import { MediaThumbnail } from './MediaThumbnail';
