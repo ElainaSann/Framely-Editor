@@ -1,5 +1,5 @@
 import React, { useRef, useState } from 'react';
-import { Grid3x3, List, Search, Film, Music, Image as ImageIcon } from 'lucide-react';
+import { List, Search, Film, Music, Image as ImageIcon } from 'lucide-react';
 import { useStore } from '../../store';
 import { createMediaItem } from '../../services/media';
 import { MediaThumbnail } from './MediaThumbnail';
@@ -89,7 +89,7 @@ export const MediaBrowser: React.FC = () => {
                 : 'bg-dark-panel hover:bg-dark-border text-gray-400'
             }`}
           >
-            <Grid3x3 size={12} className="mx-auto" />
+            ⊞
           </button>
           <button
             onClick={() => setViewMode('list')}
@@ -99,7 +99,7 @@ export const MediaBrowser: React.FC = () => {
                 : 'bg-dark-panel hover:bg-dark-border text-gray-400'
             }`}
           >
-            <List size={12} className="mx-auto" />
+            ☰
           </button>
         </div>
       </div>

@@ -37,7 +37,7 @@ export const TimelineTrack: React.FC<TimelineTrackProps> = ({
         const rect = e.currentTarget.getBoundingClientRect();
         const x = e.clientX - rect.left;
         // Calculate time position for future drag implementation
-        const _time = (x / (rect.width * zoom)) * duration - dragOffset;
+        void ((x / (rect.width * zoom)) * duration - dragOffset);
 
         onSelectClip(draggedClip);
       }}

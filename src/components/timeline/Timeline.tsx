@@ -187,7 +187,7 @@ export const Timeline: React.FC = () => {
             </div>
 
             {/* Tracks */}
-            {[...TRACKS.video, ...TRACKS.audio].map((track, index) => (
+            {[...TRACKS.video, ...TRACKS.audio].map((track) => (
               <TimelineTrack
                 key={track}
                 track={track}
