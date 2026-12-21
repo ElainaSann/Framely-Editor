@@ -5,6 +5,7 @@ interface StoreState extends EditorState {
   media: MediaItem[];
   history: Array<{ timeline: TimelineClip[]; textOverlays: TextOverlay[] }>;
   historyIndex: number;
+  duration: number;
 
   // Project actions
   createProject: (name: string, width: number, height: number, fps: number) => void;
@@ -55,6 +56,7 @@ export const useStore = create<StoreState>((set) => ({
   media: [],
   history: [],
   historyIndex: -1,
+  duration: 0,
 
   createProject: (name, width, height, fps) => {
     const project: Project = {

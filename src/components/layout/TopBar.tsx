@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Menu, Undo2, Redo2, Settings, ChevronDown } from 'lucide-react';
+import { Undo2, Redo2, Settings, ChevronDown } from 'lucide-react';
 import { useStore } from '../../store';
 
 export const TopBar: React.FC = () => {

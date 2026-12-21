@@ -4,7 +4,7 @@ import { useStore } from '../../store';
 import { formatDuration } from '../../services/media';
 
 export const Preview: React.FC = () => {
-  const { currentTime, isPlaying, setCurrentTime, setIsPlaying, currentProject, timeline, media } = useStore();
+  const { currentTime, isPlaying, setCurrentTime, setIsPlaying, currentProject, timeline } = useStore();
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [duration, setDuration] = useState(0);
   const [playbackSpeed, setPlaybackSpeed] = useState(1);

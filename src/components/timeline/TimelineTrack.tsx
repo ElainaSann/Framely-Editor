@@ -13,7 +13,6 @@ interface TimelineTrackProps {
 }
 
 export const TimelineTrack: React.FC<TimelineTrackProps> = ({
-  track,
   clips,
   zoom,
   duration,
@@ -37,7 +36,8 @@ export const TimelineTrack: React.FC<TimelineTrackProps> = ({
 
         const rect = e.currentTarget.getBoundingClientRect();
         const x = e.clientX - rect.left;
-        const time = (x / (rect.width * zoom)) * duration - dragOffset;
+        // Calculate time position for future drag implementation
+        const _time = (x / (rect.width * zoom)) * duration - dragOffset;
 
         onSelectClip(draggedClip);
       }}
